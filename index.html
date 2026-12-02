@@ -29,7 +29,7 @@
     <h1>I build data pipelines and ML models, and I know how to explain why they matter.</h1>
     <p class="hero-sub">Yousef ElShazly. Data analyst and ML engineer in Cairo, currently an ML intern at FlyRank.</p>
     <p class="actions">
-      <a class="btn" href="mailto:yousefamrelshazly@gmail.com">Email me to discuss a role</a>
+      <a class="btn" href="#contact">Message me to discuss a role</a>
       <a class="text-link" href="Yousef_Elshazly_CV.pdf">Download CV</a>
     </p>
   </header>
@@ -135,10 +135,29 @@
 
     <section class="container block contact" id="contact">
       <h2 class="section-title">Contact</h2>
-      <p class="contact-lead">Hiring for a data analyst or ML role? Send me an email and we can talk.</p>
-      <p class="actions">
-        <a class="btn" href="mailto:yousefamrelshazly@gmail.com">Email me to discuss a role</a>
-      </p>
+      <p class="contact-lead">Hiring for a data analyst or ML role? Send me a message and we can talk.</p>
+
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/mbgonqkv" method="POST" novalidate>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+        </div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <p class="actions">
+          <button class="btn" type="submit">Send message</button>
+          <a class="text-link" href="mailto:yousefamrelshazly@gmail.com">Or email me directly</a>
+        </p>
+        <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+
       <ul class="links">
         <li><a href="https://www.linkedin.com/in/yousef-elshazly-9aa520256">LinkedIn</a></li>
         <li><a href="https://github.com/yousefelshazly">GitHub</a></li>
@@ -151,5 +170,7 @@
   <footer class="container footer">
     <p>&copy; 2026 Yousef ElShazly</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
